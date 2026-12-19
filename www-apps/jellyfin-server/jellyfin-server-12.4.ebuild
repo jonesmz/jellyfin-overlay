@@ -44,9 +44,9 @@ NUGETS="
 	metabrainz.common.json@7.2.0
 	metabrainz.common@4.1.1
 	metabrainz.musicbrainz@8.0.1
-	microsoft.aspnetcore.app.runtime.linux-x64@10.0.11
-	microsoft.aspnetcore.authorization@10.0.11
-	microsoft.aspnetcore.metadata@10.0.11
+	microsoft.aspnetcore.app.runtime.linux-x64@10.0.16
+	microsoft.aspnetcore.authorization@10.0.14
+	microsoft.aspnetcore.metadata@10.0.14
 	microsoft.build.framework@17.11.31
 	microsoft.build.framework@18.0.2
 	microsoft.codeanalysis.analyzers@3.11.0
@@ -59,48 +59,48 @@ NUGETS="
 	microsoft.codeanalysis.csharp@5.9.0
 	microsoft.codeanalysis.workspaces.common@5.0.0
 	microsoft.codeanalysis.workspaces.msbuild@5.0.0
-	microsoft.data.sqlite.core@10.0.11
-	microsoft.data.sqlite@10.0.11
-	microsoft.entityframeworkcore.abstractions@10.0.11
-	microsoft.entityframeworkcore.analyzers@10.0.11
-	microsoft.entityframeworkcore.design@10.0.11
-	microsoft.entityframeworkcore.relational@10.0.11
-	microsoft.entityframeworkcore.sqlite.core@10.0.11
-	microsoft.entityframeworkcore.sqlite@10.0.11
-	microsoft.entityframeworkcore.tools@10.0.11
-	microsoft.entityframeworkcore@10.0.11
+	microsoft.data.sqlite.core@10.0.14
+	microsoft.data.sqlite@10.0.14
+	microsoft.entityframeworkcore.abstractions@10.0.14
+	microsoft.entityframeworkcore.analyzers@10.0.14
+	microsoft.entityframeworkcore.design@10.0.14
+	microsoft.entityframeworkcore.relational@10.0.14
+	microsoft.entityframeworkcore.sqlite.core@10.0.14
+	microsoft.entityframeworkcore.sqlite@10.0.14
+	microsoft.entityframeworkcore.tools@10.0.14
+	microsoft.entityframeworkcore@10.0.14
 	microsoft.extensions.apidescription.server@10.0.0
-	microsoft.extensions.caching.abstractions@10.0.11
+	microsoft.extensions.caching.abstractions@10.0.14
 	microsoft.extensions.caching.abstractions@2.0.0
-	microsoft.extensions.caching.memory@10.0.11
+	microsoft.extensions.caching.memory@10.0.14
 	microsoft.extensions.caching.memory@2.0.0
-	microsoft.extensions.configuration.abstractions@10.0.11
-	microsoft.extensions.configuration.binder@10.0.11
-	microsoft.extensions.configuration@10.0.11
-	microsoft.extensions.dependencyinjection.abstractions@10.0.11
+	microsoft.extensions.configuration.abstractions@10.0.14
+	microsoft.extensions.configuration.binder@10.0.14
+	microsoft.extensions.configuration@10.0.14
+	microsoft.extensions.dependencyinjection.abstractions@10.0.14
 	microsoft.extensions.dependencyinjection.abstractions@2.0.0
-	microsoft.extensions.dependencyinjection@10.0.11
+	microsoft.extensions.dependencyinjection@10.0.14
 	microsoft.extensions.dependencyinjection@9.0.0
 	microsoft.extensions.dependencymodel@10.0.0
-	microsoft.extensions.dependencymodel@10.0.11
-	microsoft.extensions.diagnostics.abstractions@10.0.11
-	microsoft.extensions.diagnostics.healthchecks.entityframeworkcore@10.0.11
-	microsoft.extensions.diagnostics@10.0.11
-	microsoft.extensions.fileproviders.abstractions@10.0.11
-	microsoft.extensions.hosting.abstractions@10.0.11
-	microsoft.extensions.http@10.0.11
-	microsoft.extensions.logging.abstractions@10.0.11
+	microsoft.extensions.dependencymodel@10.0.14
+	microsoft.extensions.diagnostics.abstractions@10.0.14
+	microsoft.extensions.diagnostics.healthchecks.entityframeworkcore@10.0.14
+	microsoft.extensions.diagnostics@10.0.14
+	microsoft.extensions.fileproviders.abstractions@10.0.14
+	microsoft.extensions.hosting.abstractions@10.0.14
+	microsoft.extensions.http@10.0.14
+	microsoft.extensions.logging.abstractions@10.0.14
 	microsoft.extensions.logging.abstractions@9.0.0
-	microsoft.extensions.logging@10.0.11
+	microsoft.extensions.logging@10.0.14
 	microsoft.extensions.logging@9.0.0
-	microsoft.extensions.options.configurationextensions@10.0.11
-	microsoft.extensions.options@10.0.11
+	microsoft.extensions.options.configurationextensions@10.0.14
+	microsoft.extensions.options@10.0.14
 	microsoft.extensions.options@2.0.0
 	microsoft.extensions.options@9.0.0
-	microsoft.extensions.primitives@10.0.11
+	microsoft.extensions.primitives@10.0.14
 	microsoft.extensions.primitives@2.0.0
 	microsoft.extensions.primitives@9.0.0
-	microsoft.netcore.app.runtime.linux-x64@10.0.11
+	microsoft.netcore.app.runtime.linux-x64@10.0.16
 	microsoft.netcore.platforms@1.1.0
 	microsoft.openapi@2.7.5
 	microsoft.visualstudio.solutionpersistence@1.0.52
@@ -151,10 +151,10 @@ NUGETS="
 	skiasharp@3.119.2
 	skiasharp@3.119.4
 	smartanalyzers.multithreadinganalyzer@1.1.31
-	sqlitepclraw.bundle_e_sqlite3@2.1.12
-	sqlitepclraw.core@2.1.12
-	sqlitepclraw.lib.e_sqlite3@2.1.12
-	sqlitepclraw.provider.e_sqlite3@2.1.12
+	sqlitepclraw.bundle_e_sqlite3@2.1.13
+	sqlitepclraw.core@2.1.13
+	sqlitepclraw.lib.e_sqlite3@2.1.13
+	sqlitepclraw.provider.e_sqlite3@2.1.13
 	stylecop.analyzers.unstable@1.2.0.556
 	stylecop.analyzers@1.2.0-beta.556
 	svg.custom@3.7.0
